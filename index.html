@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Microcontroller Selector Test App</title>
+    <style>
+      body { font-family: Arial, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 16px; }
+      .filter-group { margin-bottom: 12px; }
+      .filter-group-title { font-weight: 600; margin-bottom: 6px; }
+      .filter-options { display: flex; gap: 8px; flex-wrap: wrap; }
+      .filter-button { padding: 6px 10px; border: 1px solid #888; background: #fff; border-radius: 6px; cursor: pointer; }
+      .filter-button.selected { background: #0066ff; color: #fff; border-color: #0050d4; }
+      #status-message { margin: 12px 0; color: #333; }
+      #user-query-input { width: 100%; min-height: 80px; font-family: inherit; padding: 8px; }
+      #generate-button { margin-top: 8px; padding: 8px 12px; }
+      #final-prompt-output { white-space: pre-wrap; background: #f6f8fa; padding: 12px; border-radius: 6px; border: 1px solid #e1e4e8; margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>Microcontroller Selector - Test App</h1>
+
+    <section>
+      <h2>Filters</h2>
+      <div id="filters-container"></div>
+      <div id="status-message">No filters selected</div>
+    </section>
+
+    <section>
+      <h2>Your Query</h2>
+      <textarea id="user-query-input" placeholder="Describe your project or ask for a recommendation..."></textarea>
+      <div>
+        <button id="generate-button" type="button">Generate Prompt</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Generated Prompt</h2>
+      <div id="final-prompt-output">(press Generate Prompt to show result)</div>
+    </section>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

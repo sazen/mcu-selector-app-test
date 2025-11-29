@@ -1,0 +1,8 @@
+{
+  "name": "mcu-selector-app",
+  "private": true,
+  "scripts": {
+    "start": "npx wrangler pages dev .",
+    "deploy": "npx wrangler pages deploy ."
+  }
+}
